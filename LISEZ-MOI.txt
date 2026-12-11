@@ -1,0 +1,47 @@
+PHYSICS ACADEMY · KHADIJA
+العلوم الفيزيائية · السنة السابعة أساسي · الثلاثي الأول
+=====================================================
+UTILISATION IMMÉDIATE
+Décompresser le ZIP entièrement, ouvrir index.html sur ordinateur.
+Sur téléphone, GitHub Pages est conseillé. Le site fonctionne sans API,
+sans compte et sans réseau (hors liens vers les sujets originaux).
+Le contenu est en arabe avec les unités et symboles scientifiques usuels.
+
+PARCOURS CONSEILLÉ CE SOIR
+1. Diagnostic de 5–10 minutes.
+2. Priorité : mélange, filtration, distillation, eau potable et eaux usées.
+3. Air, pression atmosphérique, expérience de Torricelli et conversions.
+4. Atlas des symboles, des appareils et simulateurs.
+5. Un examen blanc de 60 minutes, puis correction et reprise des erreurs.
+Le volume est complémentaire et peut être exclu du diagnostic si le
+chapitre n'a pas encore été étudié. Privilégier les leçons du cahier.
+Prévoir des pauses et ne pas faire tous les examens si le temps manque.
+
+DÉPLOIEMENT GITHUB PAGES
+1. Créer un dépôt public, par exemple physique-revision-7eme.
+2. Add file > Upload files.
+3. Déposer le CONTENU extrait du ZIP directement à la racine :
+   index.html, app.js, content.js, visuals.js, sources.js, style.css,
+   dossier assets/ et autres fichiers. Ne pas charger seulement le ZIP.
+4. Commit changes.
+5. Settings > Pages > Source : Deploy from a branch.
+6. Branch main, dossier / (root), Save.
+7. Attendre la publication et ouvrir le lien affiché dans Settings > Pages.
+   Adresse type : https://VOTRE-COMPTE.github.io/physique-revision-7eme/
+
+SOURCES ET LIMITES
+Les dix sujets PDF du corpus ont été téléchargés et leurs pages examinées.
+Les liens originaux figurent dans le site et corpus_10_examens.csv.
+Neuf illustrations sont des extraits circonscrits de ces sujets, avec
+attribution. Les droits de republication publique n'ont pas été vérifiés.
+Les PDF intégraux ne sont pas redistribués. Les examens blancs et exercices
+sont originaux. Les expériences avec mercure, flamme et réactifs sont
+uniquement étudiées par illustrations et simulation — ne pas les refaire
+à domicile. Les valeurs de pression par altitude sont approximatives.
+L'année du sujet 7 est notée « décembre 2021 » en raison d'une incohérence
+entre l'année scolaire imprimée et la date/nom d'archive.
+
+PRIVACITÉ
+Seul le prénom Khadija figure par défaut dans les fichiers publics.
+Le nom complet et l'école peuvent être ajoutés dans les paramètres locaux.
+Les progrès sont conservés dans le navigateur, sans transmission.
